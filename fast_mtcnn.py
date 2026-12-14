@@ -7,6 +7,11 @@ import cv2
 from facenet_pytorch import MTCNN
 import torch
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 class FastMTCNN(object):
     """Fast MTCNN implementation."""
 
